@@ -1,6 +1,6 @@
-### ewsdocker/debian-netsurf-packager:9.5.3  
-**The NetSurf Internet Browser in a Docker image.**  
+### ewsdocker/debian-netsurf-packager:9.5.4  
 
+**The NetSurf Internet Browser in a Docker image.**  
 ____  
 The **ewsdocker/debian-netsurf-packager** downloads the latest build script for the Open Source [NetSurf](http://www.netsurf-browser.org/) browser for <b>Debian</b> platform, compiles and builds the latest NetSurf browser and packages the resultant binary and required libraries into a tarball, which is then converted to a Debian package for installation in a Debian 9 operating system or container os.
 ____  
@@ -33,7 +33,7 @@ ____
       <th>&nbsp;Docker Tag&nbsp;</th>
       <th>&nbsp;Git Version&nbsp;</th>
       <th>&nbsp;<a style="text-decoration:none;" href="http://www.netsurf-browser.org/">NetSurf</a>&nbsp;</th>
-      <th>&nbsp;debian-base-gui&nbsp;</th>
+      <th>&nbsp;debian-base&nbsp;</th>
     </tr>
   </thead>
   <tbody>
@@ -42,24 +42,24 @@ ____
     </tr>
     <tr>
       <th><b>latest</b></th>
-      <th>9.5.3</th>
+      <th>9.5.4</th>
       <th>3.8</th>
-      <th>9.5.6-gtk2</th>
+      <th>9.5.6</th>
     </tr>
     <tr>
-      <th><b>9.5.3</b></th>
-      <th>9.5.3</th>
+      <th><b>9.5.4</b></th>
+      <th>9.5.4</th>
       <th>3.8</th>
-      <th>9.5.6-gtk2</th>
+      <th>9.5.6</th>
     </tr>
     <tr>
       <th colspan=4><br>Edge<br><br></th>
     </tr>
     <tr>
       <th><b>edge</b></th>
-      <th>9.5.4</th>
+      <th>9.5.5</th>
       <th>3.8</th>
-      <th>9.5.6-gtk2</th>
+      <th>9.5.6</th>
     </tr>
   </tbody>
 </table>  
