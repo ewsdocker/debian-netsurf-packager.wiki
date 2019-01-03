@@ -23,16 +23,16 @@ ____
        ewsdocker/debian-netsurf-packager lms-setup  
 
 ____  
-**ewsdocker/debian-netsurf-packager:9.5.4**
+**ewsdocker/debian-netsurf-packager:9.6.0**
   
     docker run --rm \
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-netsurf-packager-9.5.4:/root \
-               --name=debian-netsurf-packager-9.5.4 \
-           ewsdocker/debian-netsurf-packager:9.5.4 lms-setup  
+               -v ${HOME}/.config/docker/debian-netsurf-packager-9.6.0:/root \
+               --name=debian-netsurf-packager-9.6.0 \
+           ewsdocker/debian-netsurf-packager:9.6.0 lms-setup  
 
 ____  
 Assuming the values shown above, the following table shows the mapping of the _docker host directories_ to the corresponding _container volumes_:
@@ -60,7 +60,7 @@ Assuming the values shown above, the following table shows the mapping of the _d
   </tr>
   <tr>
    <td>/root</td>
-   <td>~/.config/docker/debian-netsurf-packager-9.5.4
+   <td>~/.config/docker/debian-netsurf-packager-9.6.0
   </tr>
  </tbody>
 </table>
@@ -109,14 +109,14 @@ ____
        ewsdocker/debian-netsurf-packager
 
 _____  
-**ewsdocker/debian-netsurf-packager:9.5.4**
+**ewsdocker/debian-netsurf-packager:9.6.0**
   
     docker run -v /etc/localtime:/etc/localtime:ro \
            -v ${HOME}/source:/source \
-           -v ${HOME}/.config/docker/debian-netsurf-packager-9.5.4/workspace:/workspace \
-           -v ${HOME}/.config/docker/debian-netsurf-packager-9.5.4:/root \
-           --name=debian-netsurf-packager-9.5.4 \
-       ewsdocker/debian-netsurf-packager:9.5.4  
+           -v ${HOME}/.config/docker/debian-netsurf-packager-9.6.0/workspace:/workspace \
+           -v ${HOME}/.config/docker/debian-netsurf-packager-9.6.0:/root \
+           --name=debian-netsurf-packager-9.6.0 \
+       ewsdocker/debian-netsurf-packager:9.6.0  
 
 ____  
 #### <a name="mapping"></a>Mapping docker host resources to the docker container  

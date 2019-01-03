@@ -21,24 +21,30 @@ The following table shows the relationship between the **Docker Tag** name, **Gi
     <tr><th colspan=4><br>Newest Version<br><br></th></tr>
     <tr>
       <th><b>latest</b></th>
-      <th>9.5.4</th>
+      <th>9.6.0</th>
       <td><center>3.8</center></td>
-      <td><center>9.5.6</center></td>
+      <td><center>9.6.0</center></td>
     </tr>
     <tr>
-      <th><b>9.5.4</b></th>
-      <th>9.5.4</th>
+      <th><b>9.6.0</b></th>
+      <th>9.6.0</th>
       <td><center>3.8</center></td>
-      <td><center>9.5.6</center></td>
+      <td><center>9.6.0</center></td>
     </tr>
     <tr><th colspan=5><br>Edge Development<br><br></th></tr>
     <tr>
       <th><b>edge</b></th>
-      <th>9.5.5</th>
+      <th>9.6.1</th>
       <td><center>3.8</center></td>
-      <td><center>9.5.6</center></td>
+      <td><center>9.6.0</center></td>
     </tr>
     <tr><th colspan=5><br> Version History<br><br></th></tr>
+    <tr>
+      <th><b>9.6.0</b></th>
+      <th>9.6.0</th>
+      <td><center>3.8</center></td>
+      <td><center>9.6.0</center></td>
+    </tr>
     <tr>
       <th><b>9.5.4</b></th>
       <th>9.5.4</th>
